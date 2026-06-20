@@ -1,0 +1,28 @@
+name: module_15_assignment
+description: "Module 15 Personal Profile Card Assignment."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/profile_photo.png
+    - assets/images/traveling.png
+    - assets/images/gaming.png
